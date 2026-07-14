@@ -47,6 +47,7 @@ The dataset contains customer information such as:
 
 ## 📁 Project Structure
 
+```text
 Credit-Scoring-Model/
 │
 ├── data/
@@ -59,7 +60,8 @@ Credit-Scoring-Model/
 │
 ├── README.md
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+```
 
 
 ## 🔄 Project Workflow
