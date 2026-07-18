@@ -55,8 +55,6 @@ Credit-Scoring-Model/
 ├── notebook/
 │   └── Credit_Scoring_Model.ipynb
 │
-├── images/
-│
 ├── README.md
 ├── requirements.txt
 └── .gitignore
